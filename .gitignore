@@ -1,0 +1,21 @@
+# Konfidencialūs duomenys (Tavo API raktai čia!)
+.env
+*.env
+auth.json
+config.json
+
+# Node.js bibliotekos (Jos užima daug vietos ir jų nereikia kelti)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operacinės sistemos šiukšlės
+.DS_Store
+Thumbs.db
+
+# IDE (Cursor/VS Code) nustatymai
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
