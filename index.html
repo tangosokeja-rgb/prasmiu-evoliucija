@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PRASMIŲ EVOLIUCIJA</title>
+  <meta name="description" content="Nuotrauka → Audio → Video su kalbančiu avataru. Prasmių laboratorija." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">✦</span>
+        <span class="brand__text">PRASMIŲ EVOLIUCIJA</span>
+      </a>
+      <nav class="nav">
+        <a href="#naujienos">Naujienos</a>
+        <a href="#komanda">Komanda</a>
+        <a href="#paslaugos">Paslaugos</a>
+        <a href="#procesas">Procesas</a>
+        <a href="#kontaktai">Kontaktai</a>
+      </nav>
+      <a class="btn btn--ghost" href="#procesas">Peržiūrėti procesą</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. NAUJIENOS / HERO -->
+    <section id="naujienos" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="pill">Sėkmingai baigta <strong>100 užduočių misija</strong></div>
+          <h1>PRASMIŲ EVOLIUCIJA</h1>
+          <p class="lead">Mes stovime ant didžiausio žmonijos lūžio slenksčio.</p>
+
+          <div class="quote">
+            <p>
+              Sveiki. Mes stovime ant didžiausio žmonijos lūžio slenksčio.
+              Du tūkstančiai dvidešimt šeštaisiais – du tūkstančiai trisdešimtaisiais metais mūsų kasdienybė galutinai susijungs su dirbtiniu intelektu.
+              Taigi, kaip išlikti balanse su savo siela šitame skaitmeniniame amžiuje? Atsakymą žiūrėkite toliau.
+            </p>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn" href="#video-ivadas">▶ Žiūrėti: Įvadas</a>
+            <a class="btn btn--secondary" href="#video-prasmiu">▶ Žiūrėti: Prasmių evoliucija</a>
+          </div>
+
+          <div class="mini">
+            <span class="dot"></span>
+            <span>Išvadas galite matyti čia: <a href="#video-ivadas">Įvadas</a> · <a href="#video-prasmiu">Prasmių evoliucija</a></span>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="glass card">
+            <div class="card__title"><a href="#audio-video">Šaltiniai</a></div>
+            <div class="card__body">
+              <div class="media-grid">
+                <figure class="media">
+                  <img src="assets/ivado-prof-ledi.png" alt="Profesorė Ledi – Įvado nuotrauka" onerror="this.closest('figure').classList.add('media--missing')" />
+                  <figcaption>Įvadas: Profesorė Ledi</figcaption>
+                </figure>
+                <figure class="media">
+                  <img src="assets/galactic-data-analyst-hope.png" alt="Galactic Data Analyst Hope – nuotrauka" onerror="this.closest('figure').classList.add('media--missing')" />
+                  <figcaption>Prasmių evoliucija: ekspertė Hope</figcaption>
+                </figure>
+              </div>
+
+              <div class="hint">
+                Jei vaizdai nesikrauna, pabandyk atnaujinti puslapį arba patikrinti interneto ryšį.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO + AUDIO -->
+    <section id="audio-video" class="section" aria-label="Video ir audio išvados">
+      <div class="container">
+        <div class="section__head">
+          <h2>Audio + Video</h2>
+          <p class="muted">Čia rasi įvadinį pasakojimą ir „Prasmių evoliucijos“ vaizdo įrašus.</p>
+        </div>
+
+        <div class="two-col">
+          <article id="video-ivadas" class="glass panel">
+            <header class="panel__head">
+              <h3>Įvadas</h3>
+              <p class="muted">„Atsakymą žiūrėkite toliau.“</p>
+            </header>
+            <div class="panel__body">
+              <!-- AUDIO (bandome kelis failų pavadinimus) -->
+              <audio class="audio" controls preload="metadata">
+                <source src="assets/ivadas.mp3" type="audio/mpeg">
+                <source src="assets/ivadas.MP3" type="audio/mpeg">
+                <source src="assets/Įvadas.mp3" type="audio/mpeg">
+                Jūsų naršyklė nepalaiko audio.
+              </audio>
+
+              <!-- VIDEO (bandome kelis failų pavadinimus) -->
+              <video class="video" controls preload="metadata" poster="assets/ivado-prof-ledi.png">
+                <source src="assets/ivadas.mp4" type="video/mp4">
+                <source src="assets/ĮVADAS.mp4" type="video/mp4">
+                <source src="assets/IVADAS.mp4" type="video/mp4">
+                Jūsų naršyklė nepalaiko video.
+              </video>
+
+              <details class="transcript">
+                <summary>Tekstas</summary>
+                <p>
+                  Sveiki. Mes stovime ant didžiausio žmonijos lūžio slenksčio. Du tūkstančiai dvidešimt šeštaisiais – du tūkstančiai trisdešimtaisiais metais mūsų kasdienybė galutinai susijungs su dirbtiniu intelektu.
+                  Taigi, kaip išlikti balanse su savo siela šitame skaitmeniniame amžiuje? Atsakymą žiūrėkite toliau.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article id="video-prasmiu" class="glass panel">
+            <header class="panel__head">
+              <h3>Prasmių evoliucija</h3>
+              <p class="muted">„Mašinos skaičiuos, o mes kursime prasmes.“</p>
+            </header>
+            <div class="panel__body">
+              <!-- AUDIO -->
+              <audio class="audio" controls preload="metadata">
+                <source src="assets/prasmiu-evoliucija.mp3" type="audio/mpeg">
+                <source src="assets/Prasmių evoliucija.mp3" type="audio/mpeg">
+                Jūsų naršyklė nepalaiko audio.
+              </audio>
+
+              <!-- VIDEO -->
+              <video class="video" controls preload="metadata" poster="assets/hope.jpg">
+                <source src="assets/prasmiu-evoliucija.mp4" type="video/mp4">
+                <source src="assets/Prasmių_evoliucija.mp4" type="video/mp4">
+                Jūsų naršyklė nepalaiko video.
+              </video>
+
+              <details class="transcript">
+                <summary>Tekstas</summary>
+                <p>
+                  Sveiki! Esame ant pokyčių slenksčio. Kasdienybė galutinai susijungs su dirbtiniu intelektu, tačiau tikroji evoliucija vyks mūsų viduje.
+                  Svarbūs gebėjimai bus neuro lankstumas ir emocinis intelektas. Kaip išliksime harmonijoje? Per buvimą „čia ir dabar“.
+                  Mokėjimas laiku išjungti ekraną ir įsiklausyti į tylą taps būtinybe. Mašinos skaičiuos, o mes kursime prasmes.
+                </p>
+              </details>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout glass">
+          <p class="callout__big">„Mašinos skaičiuos, o mes kursime prasmes.“</p>
+          <p class="muted">Ši idėja veda per visą užduoties procesą – nuo nuotraukos iki kalbančio avataro ir publikavimo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. KOMANDA -->
+    <section id="komanda" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Komanda</h2>
+          <p class="muted">Trys personos – trys perspektyvos: vizija, duomenys ir strategija.</p>
+        </div>
+
+        <div class="cards">
+          <article class="glass person">
+            <div class="person__media">
+              <img src="assets/profesore-ledi.png" alt="Profesorė Ledi" onerror="this.classList.add('img--missing')" />
+            </div>
+            <div class="person__body">
+              <h3>Profesorė Ledi</h3>
+              <p class="muted">Vizionierė, tyrinėjanti prasmių evoliuciją DI amžiuje. Jungia mokslą, kūrybą ir sielos intelektą.</p>
+              <ul class="bullets">
+                <li>Mokslas + menas</li>
+                <li>Prasmių architektūra</li>
+                <li>Įkvėpimas per aiškumą</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="glass person">
+            <div class="person__media">
+              <img src="assets/galactic-data-analyst-hope.png" alt="Galactic Data Analyst Hope" onerror="this.classList.add('img--missing')" />
+            </div>
+            <div class="person__body">
+              <h3>Galactic Data Analyst Hope</h3>
+              <p class="muted">Dirbtinio intelekto ir duomenų analizės ekspertė. Tyrinėja žmonijos ir technologijų sintezę.</p>
+              <ul class="bullets">
+                <li>DI praktikos</li>
+                <li>Duomenų įžvalgos</li>
+                <li>Technologijų etika</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="glass person person--accent">
+            <div class="person__media">
+              <div class="consultant-badge" aria-hidden="true">
+                <span class="consultant-badge__icon">🧭</span>
+              </div>
+            </div>
+            <div class="person__body">
+              <h3>Strateginis prasmių konsultantas</h3>
+              <p class="muted">
+                DI konsultantas, atsakantis tik į „Prasmių evoliucijos“ temą: neuro lankstumą, emocinį intelektą,
+                buvimą „čia ir dabar“ ir žmogaus–DI balansą.
+              </p>
+              <button class="btn btn--secondary" id="openChatFromTeam">Paklausk konsultanto</button>
+              <p class="tiny muted">Atsakymai generuojami saugioje dirbtinio intelekto aplinkoje.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PASLAUGOS -->
+    <section id="paslaugos" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Paslaugos</h2>
+          <p class="muted">Mokslas, DI ir prasmių kūrimas – vienoje laboratorijoje.</p>
+        </div>
+
+        <div class="services">
+          <div class="glass service">
+            <div class="service__icon">🧪</div>
+            <h3>Mokslas meniškai ir praktiškai</h3>
+            <p class="muted">Kompleksines idėjas paverčiame aiškiomis, estetiškomis, pritaikomomis patirtimis.</p>
+          </div>
+          <div class="glass service">
+            <div class="service__icon">⚙️</div>
+            <h3>DI optimizacijos</h3>
+            <p class="muted">Procesų automatizavimas, turinio generavimas, strateginis DI taikymas.</p>
+          </div>
+          <div class="glass service">
+            <div class="service__icon">🧠</div>
+            <h3>Strateginis koučingas</h3>
+            <p class="muted">Neuro lankstumo ir emocinio intelekto ugdymas, sprendimų aiškumas.</p>
+          </div>
+          <div class="glass service">
+            <div class="service__icon">🌌</div>
+            <h3>Kosminiai sielos skrydžiai</h3>
+            <p class="muted">Kūrybinės refleksijos ir prasmių tyrinėjimas – vidinei evoliucijai.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROCESAS -->
+    <section id="procesas" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Svarbi informacija</h2>
+          <p class="muted">Trumpas užduoties proceso žemėlapis: nuo nuotraukos iki publikavimo.</p>
+        </div>
+
+        <div class="glass timeline">
+          <div class="step"><span class="step__n">1</span><span class="step__t">Nuotrauka (Gemini / ChatGPT)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">2</span><span class="step__t">Audio (ElevenLabs)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">3</span><span class="step__t">Avataras (HeyGen)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">4</span><span class="step__t">Video (HeyGen)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">5</span><span class="step__t">Svetainės prompt (ChatGPT)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">6</span><span class="step__t">Svetainė (Cursor)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">7</span><span class="step__t">Publikavimas (GitHub)</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step__n">8</span><span class="step__t">Pateikimas (Teams)</span></div>
+        </div>
+
+        <div class="two-col">
+          <div class="glass panel">
+            <header class="panel__head">
+              <h3>Kaip padeda „Strateginis prasmių konsultantas“</h3>
+              <p class="muted">Skaitmeninis palydovas refleksijai apie neuro lankstumą, emocinį intelektą ir žmogaus–DI balansą.</p>
+            </header>
+            <div class="panel__body">
+              <ol class="ordered">
+                <li>Užduodi klausimą apie Prasmių evoliuciją.</li>
+                <li>Agentas atsako paprastai ir praktiškai, kviesdamas į refleksiją.</li>
+                <li>Temos ribojamos į vidinę evoliuciją, sąmoningumą ir santykį su technologijomis.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="glass panel">
+            <header class="panel__head">
+              <h3>Atsakymai pritaikyti tau</h3>
+              <p class="muted">Ateityje agentas galės remtis tavo tekstais ir užrašais.</p>
+            </header>
+            <div class="panel__body">
+              <p class="muted">
+                Taip konsultantas geriau atspindės tavo kalbėjimo stilių, projektus ir asmeninius prasmių tyrinėjimus.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KONTAKTAI -->
+    <section id="kontaktai" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Kontaktai</h2>
+          <p class="muted">Prasmių laboratorija – ten, kur susitinka mokslas ir vidinė evoliucija.</p>
+        </div>
+
+        <div class="contacts">
+          <div class="glass contact">
+            <h3>Prasmių laboratorija</h3>
+            <p class="muted">Pasaulio gatvė, Vilnius</p>
+            <p class="muted">Erdvėlaikis, Žemės Stratosfera</p>
+          </div>
+          <div class="glass contact">
+            <h3>Greitos nuorodos</h3>
+            <ul class="links">
+              <li><a href="#naujienos">Naujienos</a></li>
+              <li><a href="#komanda">Komanda</a></li>
+              <li><a href="#procesas">Procesas</a></li>
+              <li><a href="#" id="openChatFromFooter">Paklausk konsultanto</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__line"></div>
+          <div class="footer__grid">
+            <span class="muted tiny">© <span id="year"></span> PRASMIŲ EVOLIUCIJA</span>
+            <span class="muted tiny">Spalvų kryptis: laboratorija (teal) + rausvi akcentai</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating consultant button + chat -->
+  <button class="fab" id="fab" aria-label="Atidaryti strateginį prasmių konsultantą">
+    <span class="fab__icon" aria-hidden="true">🧭</span>
+  </button>
+
+  <section class="chat" id="chat" aria-label="Strateginis prasmių konsultantas" role="dialog" aria-modal="false">
+    <header class="chat__head">
+      <div class="chat__title">
+        <div class="chat__badge" aria-hidden="true">🧭</div>
+        <div>
+          <strong>Strateginis prasmių konsultantas</strong>
+          <div class="chat__sub">Atsakau tik į „Prasmių evoliucijos“ temą</div>
+        </div>
+      </div>
+      <button class="iconbtn" id="closeChat" aria-label="Uždaryti pokalbį">✕</button>
+    </header>
+
+    <div class="chat__chips" id="chips">
+      <button class="chip" data-q="Kas yra neuro lankstumas?">Kas yra neuro lankstumas?</button>
+      <button class="chip" data-q="Kaip lavinti emocinį intelektą DI amžiuje?">Emocinis intelektas</button>
+      <button class="chip" data-q="Ką reiškia būti čia ir dabar?">Čia ir dabar</button>
+      <button class="chip" data-q="Kaip išlaikyti balansą su technologijomis?">Balansas su technologijomis</button>
+    </div>
+
+    <div class="chat__body" id="chatBody" aria-live="polite"></div>
+
+    <form class="chat__form" id="chatForm">
+      <input class="chat__input" id="chatInput" autocomplete="off" placeholder="Įrašyk klausimą apie Prasmių evoliuciją..." />
+      <button class="btn btn--small" type="submit">Siųsti</button>
+    </form>
+
+    <div class="chat__note">
+      <span class="muted tiny">
+        Pokalbiai su konsultantu vyksta demonstracinėje, testinei paskirčiai skirtoje versijoje.
+      </span>
+    </div>
+  </section>
+
+  <script>
+    // OPTIONAL: jei backend hostinsi ne tame pačiame domene, nustatyk čia:
+    // window.CHAT_API_URL = "https://tavo-api-domenas.com/api/chat";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
